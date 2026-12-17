@@ -139,7 +139,7 @@ export default function AboutPage() {
           <div>
             <h3 className="font-semibold mb-2">Data Collection</h3>
             <p className="text-sm text-muted-foreground">
-              Our dataset includes approximately 11,806 accepted papers and 20,326 non-deduplicated program committee members 
+              Our dataset includes approximately 11,838 accepted papers and 20,377 non-deduplicated program committee members 
               across all conferences under study. Paper and author data were primarily collected automatically via our crawler using <strong>DBLP</strong> and <strong>Semantic Scholar</strong> APIs. 
               For some conferences where API data was incomplete or unavailable, 
               data was manually crawled from official conference websites. 
