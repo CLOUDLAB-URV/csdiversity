@@ -144,12 +144,12 @@ export default function AboutPage() {
               For some conferences where API data was incomplete or unavailable, 
               data was manually crawled from official conference websites. 
               Program committee member data were manually compiled due to inconsistent website 
-              structures across conferences and years. To accelerate data collection for unavailable 
-              conferences in 2025 and 2026, paper metadata were extracted using AI by explicitly restricting the 
-              model to retrieve information solely from the provided PDF files (Papers table of contents), preventing the use of external 
-              knowledge or hallucinations. Additionally, when conferences omitted program committee members countries, 
-              this information was verified manually via Google or Google Scholar as needed. 
-              Citation data were removed from the analysis after verification revealed significant inconsistencies in the API-provided data.
+              structures across conferences and years. Citation data were removed from the analysis after verification revealed significant inconsistencies in the API-provided data.
+            </p>
+            <p className="text-sm text-muted-foreground">
+              <strong>Starting in 2025, the data collection process changed:</strong> To speed up data collection, AI was used to extract paper metadata from the conference proceedings in PDF format, which were obtained either from the official conference websites or from the IEEE and ACM digital libraries. This approach was used for conferences whose information was 
+              either unavailable through the APIs or whose API results did not meet our quality standards. The AI model was explicitly instructed to use only the information contained in these PDF files, without relying on external knowledge, in order to minimize the risk of hallucinations. When some information could not be found in the provided PDF files, the missing information was searched for manually using other sources. Additionally, for conferences in 2025 and 2026 where the countries of program committee members were not specified, 
+              this information was manually investigated and verified using Google Search and Google Scholar
             </p>
           </div>
           <div>
