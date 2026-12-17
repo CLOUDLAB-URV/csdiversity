@@ -122,7 +122,7 @@ export default async function Dashboard() {
           CSdiversity
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl">
-          Comprehensive visualization and analysis of academic conference data from systems research conferences
+          Comprehensive visualization and analysis of academic conference data from the following systems research conferences: ASPLOS, ATC, CCGRID, EUROPAR, EUROSYS, IC2E, ICDCS, IEEECLOUD, MIDDLEWARE, NSDI, OSDI, SIGCOMM, and SOCC.
         </p>
       </div>
 
