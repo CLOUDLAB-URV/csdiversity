@@ -146,7 +146,7 @@ export default function AboutPage() {
               Program committee member data were manually compiled due to inconsistent website 
               structures across conferences and years. To accelerate data collection for unavailable 
               conferences in 2025 and 2026, paper metadata were extracted using AI by explicitly restricting the 
-              model to retrieve information solely from the provided PDF files, preventing the use of external 
+              model to retrieve information solely from the provided PDF files (Paper's table of contents), preventing the use of external 
               knowledge or hallucinations. Additionally, when conferences omitted program committee members countries, 
               this information was verified manually via Google or Google Scholar as needed. 
               Citation data were removed from the analysis after verification revealed significant inconsistencies in the API-provided data.
