@@ -81,7 +81,7 @@ export default function AboutPage() {
           </CardHeader>
           <CardContent>
             <p className="text-sm text-muted-foreground">
-              Our dataset covers the period from 2000 to 2024, allowing for long-term trend analysis. 
+              Our dataset covers the period from 2000 to 2026 allowing for long-term trend analysis. 
               We examine how the academic landscape has evolved, particularly the growth of contributions 
               from Asia and the increasing involvement of major technology companies.
             </p>
@@ -139,13 +139,17 @@ export default function AboutPage() {
           <div>
             <h3 className="font-semibold mb-2">Data Collection</h3>
             <p className="text-sm text-muted-foreground">
-              Our dataset includes approximately 9,712 accepted papers and 14,996 non-deduplicated 
-              program committee members (6,917 unique individuals) across all conferences under study. 
-              Paper and author data were primarily collected automatically via our crawler using <strong>DBLP</strong> and 
-              <strong> Semantic Scholar</strong> APIs. For some conferences where API data was incomplete or unavailable, 
-              data was manually crawled from official conference websites. Program committee member data were manually 
-              compiled due to inconsistent website structures across conferences and years. Citation data were removed 
-              from the analysis after verification revealed significant inconsistencies in the API-provided data.
+              Our dataset includes approximately 11,806 accepted papers and 20,326 non-deduplicated program committee members 
+              across all conferences under study. Paper and author data were primarily collected automatically via our crawler using <strong>DBLP</strong> and <strong>Semantic Scholar</strong> APIs. 
+              For some conferences where API data was incomplete or unavailable, 
+              data was manually crawled from official conference websites. 
+              Program committee member data were manually compiled due to inconsistent website 
+              structures across conferences and years. To accelerate data collection for unavailable 
+              conferences in 2025 and 2026, paper metadata were extracted using AI by explicitly restricting the 
+              model to retrieve information solely from the provided PDF files, preventing the use of external 
+              knowledge or hallucinations. Additionally, when conferences omitted program committee members countries, 
+              this information was verified manually via Google or Google Scholar as needed. 
+              Citation data were removed from the analysis after verification revealed significant inconsistencies in the API-provided data.
             </p>
           </div>
           <div>

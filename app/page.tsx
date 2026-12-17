@@ -9,8 +9,8 @@ import { Globe2, TrendingUp, Building2, Users, Info, UserCheck, BarChart3 } from
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000";
 
 export const metadata: Metadata = {
-  title: "Dashboard",
-  description: "CSdiversity Dashboard: Comprehensive overview of academic conference statistics and trends. Explore continent distribution, Asian trends, Big Tech vs Academia analysis, committee diversity metrics, and research patterns across 13 top-tier systems and networks conferences (OSDI, ASPLOS, NSDI, SIGCOMM, EuroSys, ATC, SOCC, IEEECLOUD, CCGRID, EUROPAR, ICDCS, MIDDLEWARE, IC2E) with interactive visualizations from 2000-2024.",
+  title: "International Analysis of NSDI, OSDI, ASPLOS...",
+  description: "CSdiversity Dashboard: Comprehensive overview of academic conference statistics and trends. Explore continent distribution, Asian trends, Big Tech vs Academia analysis, committee diversity metrics, and research patterns across 13 top-tier systems and networks conferences (OSDI, ASPLOS, NSDI, SIGCOMM, EuroSys, ATC, SOCC, IEEECLOUD, CCGRID, EUROPAR, ICDCS, MIDDLEWARE, IC2E) with interactive visualizations from 2000-2026.",
   keywords: [
     "conference dashboard",
     "academic statistics",

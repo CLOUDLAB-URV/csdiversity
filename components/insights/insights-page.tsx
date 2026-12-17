@@ -401,7 +401,7 @@ export function InsightsPage({
           <CardHeader className="pb-4">
             <CardTitle className="text-xl font-semibold">Collaboration Evolution Over Time</CardTitle>
             <CardDescription>
-              Number of papers per year containing each of the top 5 country pair collaborations. The dashed line shows the total number of multi-country papers (baseline for comparison). In 2024: 41 multi-country papers total.
+              Number of papers per year containing each of the top 5 country pair collaborations. The dashed line shows the total number of multi-country papers (baseline for comparison). In 2026: 341 multi-country papers total.
             </CardDescription>
           </CardHeader>
           <CardContent>

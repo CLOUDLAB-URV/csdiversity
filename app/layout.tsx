@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     default: "CSdiversity | Academic Conference Analysis & Visualization",
     template: "%s | CSdiversity",
   },
-  description: "CSdiversity: Comprehensive academic conference data analysis and visualization platform. Explore geographic distribution, Asian trends, Big Tech vs Academia contributions, committee diversity, and research patterns across OSDI, ASPLOS, NSDI, SIGCOMM, EuroSys, ATC, SOCC, IEEECLOUD, CCGRID, EUROPAR, ICDCS, MIDDLEWARE, and IC2E. Interactive dashboards with data spanning 2000-2024.",
+  description: "CSdiversity: Comprehensive academic conference data analysis and visualization platform. Explore geographic distribution, Asian trends, Big Tech vs Academia contributions, committee diversity, and research patterns across OSDI, ASPLOS, NSDI, SIGCOMM, EuroSys, ATC, SOCC, IEEECLOUD, CCGRID, EUROPAR, ICDCS, MIDDLEWARE, and IC2E. Interactive dashboards with data spanning 2000-2026.",
   keywords: [
     "academic conferences",
     "systems research",

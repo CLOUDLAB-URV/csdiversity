@@ -15,23 +15,29 @@ This tool helps you explore patterns and trends in academic research conferences
 ## Features
 
 ### Continent Distribution
+
 See how papers are distributed across North America, Europe, Asia, and other regions. Filter by conference and year to explore specific trends.
 
 ### Asian Trends
-Track the evolution of Asian academic contributions from 2000 to 2024. View trends by individual conference or aggregate across all conferences.
+
+Track the evolution of Asian academic contributions from 2000 to 2026. View trends by individual conference or aggregate across all conferences.
 
 ### Big Tech vs Academia
+
 Compare contributions from major technology companies (Google, Microsoft, Meta, Amazon, Apple) versus academic institutions.
 
 ### Committee vs Papers
+
 Analyze the gap between program committee composition and accepted papers. Identify over-representation and under-representation patterns.
 
 ### Diversity Metrics
+
 Explore geographic diversity using the Gini-Simpson Index. Higher values indicate more balanced distribution across continents.
 
 ## Data Sources
 
 The dataset includes:
+
 - Approximately 9,712 accepted papers
 - 14,996 program committee members (6,917 unique individuals)
 - Data from 2000-2024
@@ -42,12 +48,15 @@ Data is collected from DBLP, Semantic Scholar APIs, and official conference webs
 ## Methodology
 
 ### Continental Classification
+
 Papers and committee members are mapped to continents based on author affiliations. If most authors belong to the same continent, the paper is assigned accordingly. Over 90% of papers were assigned unambiguously to a single continent.
 
 ### Diversity Index
+
 The Gini-Simpson Index measures diversity from 0 (homogeneous) to 1 (highly diverse). It's calculated as D = 1 - Σ(p_i²), where p_i is the proportion of each continent category.
 
 ### Committee vs Papers Gap
+
 The representation gap is calculated as Committee % minus Papers % for each continent. A positive gap indicates committee over-representation.
 
 ## Analytics & Instrumentation
@@ -67,14 +76,17 @@ Events are only sent when `window.gtag` exists (i.e., GA is correctly initialise
 ## Development
 
 ### Prerequisites
+
 - Node.js 18+ and npm
 
 ### Installation
+
 ```bash
 npm install
 ```
 
 ### Running Locally
+
 ```bash
 npm run dev
 ```
@@ -82,6 +94,7 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000) to view the application.
 
 ### Building for Production
+
 ```bash
 npm run build
 ```
@@ -91,11 +104,13 @@ The static export will be generated in the `out/` directory.
 ## Deployment
 
 ### Vercel (Recommended)
+
 1. Push your code to GitHub
 2. Import the repository in Vercel
 3. Deploy automatically
 
 ### GitHub Pages
+
 1. Set environment variables:
    ```
    GITHUB_PAGES=true
@@ -108,6 +123,7 @@ The static export will be generated in the `out/` directory.
 3. Deploy the `out/` directory to GitHub Pages
 
 ### Static Hosting (Netlify, Cloudflare Pages, etc.)
+
 1. Build the project:
    ```bash
    npm run build
@@ -117,6 +133,7 @@ The static export will be generated in the `out/` directory.
 ## Environment Variables
 
 Create a `.env.local` file based on `env.example`:
+
 ```
 NEXT_PUBLIC_BASE_URL=https://yourdomain.com
 NEXT_PUBLIC_GA_MEASUREMENT_ID=G-XXXXXXXXXX
