@@ -138,20 +138,21 @@ export default function AboutPage() {
         <CardContent className="space-y-4">
           <div>
             <h3 className="font-semibold mb-2">Data Collection</h3>
-            <p className="text-sm text-muted-foreground">
-              Our dataset includes approximately 11,838 accepted papers and 20,377 non-deduplicated program committee members 
-              across all conferences under study. Paper and author data were primarily collected automatically via our crawler using <strong>DBLP</strong> and <strong>Semantic Scholar</strong> APIs. 
-              For some conferences where API data was incomplete or unavailable, 
-              data was manually crawled from official conference websites. 
-              Program committee member data were manually compiled due to inconsistent website 
-              structures across conferences and years. Citation data were removed from the analysis after verification revealed significant inconsistencies in the API-provided data.
-            </p>
-            <br>
-            <p className="text-sm text-muted-foreground">
-              <strong>Starting in 2025, the data collection process changed:</strong> To speed up data collection, AI was used to extract paper metadata from the conference proceedings in PDF format, which were obtained either from the official conference websites or from the IEEE and ACM digital libraries. This approach was used for conferences whose information was 
-              either unavailable through the APIs or whose API results did not meet our quality standards. The AI model was explicitly instructed to use only the information contained in these PDF files, without relying on external knowledge, in order to minimize the risk of hallucinations. When some information could not be found in the provided PDF files, the missing information was searched for manually using other sources. Additionally, for conferences in 2025 and 2026 where the countries of program committee members were not specified, 
-              this information was manually investigated and verified using Google Search and Google Scholar
-            </p>
+            <div className="space-y-3 text-sm text-muted-foreground">
+              <p>
+                Our dataset includes approximately 11,838 accepted papers and 20,377 non-deduplicated program committee members 
+                across all conferences under study. Paper and author data were primarily collected automatically via our crawler using <strong>DBLP</strong> and <strong>Semantic Scholar</strong> APIs. 
+                For some conferences where API data was incomplete or unavailable, 
+                data was manually crawled from official conference websites. 
+                Program committee member data were manually compiled due to inconsistent website 
+                structures across conferences and years. Citation data were removed from the analysis after verification revealed significant inconsistencies in the API-provided data.
+              </p>
+              <p>
+                <strong>Starting in 2025, the data collection process changed:</strong> To speed up data collection, AI was used to extract paper metadata from the conference proceedings in PDF format, which were obtained either from the official conference websites or from the IEEE and ACM digital libraries. This approach was used for conferences whose information was 
+                either unavailable through the APIs or whose API results did not meet our quality standards. The AI model was explicitly instructed to use only the information contained in these PDF files, without relying on external knowledge, in order to minimize the risk of hallucinations. When some information could not be found in the provided PDF files, the missing information was searched for manually using other sources. Additionally, for conferences in 2025 and 2026 where the countries of program committee members were not specified, 
+                this information was manually investigated and verified using Google Search and Google Scholar.
+              </p>
+            </div>
           </div>
           <div>
             <h3 className="font-semibold mb-2">Continental Classification</h3>
